@@ -34,3 +34,32 @@ body {
   color: var(--foreground);
   font-family: Arial, Helvetica, sans-serif;
 }
+
+@custom-variant dark (&:where(.dark, .dark *));
+
+:root {
+  --page: #FAFAFA;
+  --card: #FFFFFF;
+  --soft: #FFF4E8;
+  --line: #E5E7EB;
+  --ink: #2F2F2F;
+  --subtle: #6B7280;
+}
+
+.dark {
+  --page: #0F0F10;
+  --card: #1A1A1C;
+  --soft: #2A1F14;
+  --line: #2E2E33;
+  --ink: #F3F4F6;
+  --subtle: #9CA3AF;
+}
+
+@theme inline {
+  --color-page: var(--page);
+  --color-card: var(--card);
+  --color-soft: var(--soft);
+  --color-line: var(--line);
+  --color-ink: var(--ink);
+  --color-subtle: var(--subtle);
+}
